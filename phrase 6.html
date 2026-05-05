@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>HTML Forms</h1>
+  <form>
+    <label for="username">Your Name :</label>
+    <input name="username" id="username" type="text" placeholder="Full name" required><br><br>
+
+    <label for="mail">Email :</label>
+    <input name="mail" id="mail" type="text">
+  </form>
+  <label for="pw">Password:</label>
+  <input type="password" id="pw" name="pw"><br>
+  <label for="dt">Date:</label>
+  <input type="date" id="dt" name="dt"><br>
+
+  <label for="resume">File :</label>
+  <input type="file" id="resume" name="resume"><br>
+  <Label><input type="radio" name="gender" value="Male">Male</Label>
+  <Label><input type="radio" name="gender" value="Male">Female</Label>
+  <Label><input type="radio" name="gender" value="Male">Other</Label>
+
+
+  <p>Select your hobby:</p>
+  <label><Input type="checkbox" name="hobby" value="reading">Reading </label>
+  <label><Input type="checkbox" name="hobby" value="Movie">Movie </label>
+  <label><Input type="checkbox" name="hobby" value="Singing">Singing </label>
+  <label><Input type="checkbox" name="hobby" value="Coading">Coading </label>
+  <br>
+  <button type="button">Sign up</button><br>
+  <button type="reset">Click here to reset </button>
+
+
+  <fieldset>
+    <legend>Account Details</legend>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="mail">Email:</label>
+
+    <input type="email" id="mail" name="mail"><br><br>
+    <label for="volume">volume</label>
+    <input type="range" id="volume" name="volume" min="0" max="100">
+  </fieldset>
+</body>
+
+</html>
